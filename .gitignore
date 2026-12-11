@@ -1,0 +1,13 @@
+# Arquivos gerados pela compilacao
+/petfeed
+*.o
+
+# Estado local e historico de cada execucao
+/config.txt
+/config.tmp
+/eventos.log
+
+# Resultados regeneraveis dos testes
+/verificacao-local/resultado.txt
+__pycache__/
+*.pyc
